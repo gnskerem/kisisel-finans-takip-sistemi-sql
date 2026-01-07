@@ -1,1 +1,0 @@
-# kisisel-finans-takip-sistemi-sql
